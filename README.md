@@ -53,5 +53,5 @@ In Week 2, `orders` was normalized by extracting product line items into a new `
 
 ![Revenue by Category](revenue_by_category.png)
 ![Total Revenue by Category Graph](revenue_by_category_graph.png)
-![Unsold Products Query](query_8_unsold.png)
+![Unsold Products Query](unsold.png)
 ![Constraint Check](constraint_check.png)
