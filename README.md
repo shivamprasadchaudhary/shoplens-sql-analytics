@@ -45,10 +45,13 @@ In Week 2, `orders` was normalized by extracting product line items into a new `
 3. Open and execute `queries_week2.sql` to run the 8 assessment queries and line-item check.
 
 ### Screenshots
+### Screenshots
 - revenue_by_category.png — Revenue grouped by product category (ORDER BY total_revenue DESC).
 - revenue_by_category_graph.png — Bar chart of total revenue by category plotted in pgAdmin Graph Visualiser (Q4).
-- unsold.png — Total quantity sold per product including unsold items using LEFT JOIN (Q8).
+- query_8_unsold.png — Total quantity sold per product including unsold items using LEFT JOIN (Q8).
 - constraint_check.png — Failed INSERT in pgAdmin demonstrating CHECK or FOREIGN KEY enforcement.
 
-![Total Revenue by Category](revenue_by_category_graph.png)
-![Unsold Products Query](unsold.png)
+![Revenue by Category](revenue_by_category.png)
+![Total Revenue by Category Graph](revenue_by_category_graph.png)
+![Unsold Products Query](query_8_unsold.png)
+![Constraint Check](constraint_check.png)
