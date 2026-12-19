@@ -30,3 +30,25 @@ This project sets up an e-commerce relational database in PostgreSQL and runs SQ
 ![Query 6 Result](query_results%206.png)
 ![Query 7 Result](query_results%207.png)
 ![Query 8 Result](query_results%208.png)
+
+## Week 2: Order Items, JOINs & Revenue by Category
+
+### One-to-Many Schema Design
+In Week 2, `orders` was normalized by extracting product line items into a new `order_items` table:
+- **One-to-many relationships:** `orders` (1) → `order_items` (many) and `products` (1) → `order_items` (many), allowing a single order to contain multiple products.
+- **Historical pricing:** `unit_price` is stored on `order_items` so future changes in `products.price` do not alter past order totals.
+- **Data integrity:** Enforced via `NOT NULL`, `FOREIGN KEY` constraints on `order_id` and `product_id`, and `CHECK (quantity > 0)` to reject zero, negative, or orphan inserts.
+
+### How to Run in pgAdmin
+1. Open the **Query Tool** on your `shoplens` database.
+2. Open and execute `migration_week2.sql` (run the commented bad-insert checks one by one to confirm constraint failures).
+3. Open and execute `queries_week2.sql` to run the 8 assessment queries and line-item check.
+
+### Screenshots
+- screenshots/revenue_by_category.png — Revenue grouped by product category (ORDER BY total_revenue DESC).
+- screenshots/revenue_by_category_graph.png — Bar chart of total revenue by category plotted in pgAdmin Graph Visualiser (Q4).
+- screenshots/unsold.png — Total quantity sold per product including unsold items using LEFT JOIN (Q8).
+- screenshots/constraint_check.png — Failed INSERT in pgAdmin demonstrating CHECK or FOREIGN KEY enforcement.
+
+![Total Revenue by Category](screenshots/revenue_by_category_graph.png)
+![Unsold Products Query](screenshots/unsold.png)
