@@ -54,3 +54,24 @@ In Week 2, `orders` was normalized by extracting product line items into a new `
 ![Total Revenue by Category Graph](revenue_by_category_graph.png)
 ![Unsold Products Query](unsold.png)
 ![Constraint Check](constraint_check.png)
+
+## Week 3 — Staging, Analytical Queries, Views & Indexing
+
+### Database & Pipeline Summary
+- **Staging & Cleaning (import_week3.sql):** Loaded raw CSVs into staging_customers, staging_orders, and staging_order_items, deduplicated emails/orders, normalized dates, handled GENERATED ALWAYS AS IDENTITY on orders.order_id with OVERRIDING SYSTEM VALUE, and synced sequences.
+- Dataset Scale: customers (207), products (20), orders (1,160), and order_items (2,968).
+- **Views (views.sql):** Created monthly_revenue and customer_summary.
+- **Analytical Queries (queries_week3.sql):** MoM revenue growth (LAG()), customer spend quartiles (NTILE(4)), correlated category-average subqueries, and revenue-share CTEs.
+- **Indexing (indexes.sql):** Added B-tree indexes on orders(order_date), orders(customer_id), order_items(order_id), and order_items(product_id).
+
+### Verification & EXPLAIN Screenshots
+- Row counts: ![Row Counts Verified](row_counts_verified.png)
+- Query output: ![Queries Output](queries_output.png)
+- Before indexing: ![EXPLAIN Before](explain_before.png)
+- After indexing: ![EXPLAIN After](explain_after.png)
+
+
+
+
+
+
