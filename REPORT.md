@@ -19,6 +19,7 @@
 | 5 | Mixer Grinder | Home & Kitchen | 355 | 1,242,500.00 |
 
 - **Recommendation:** Protect safety stock on Laptops, Smartphones, and Cookware Sets, and test high-margin accessories/warranty bundles at checkout.
+![Q1 Top Products](q1_top_products.png)
 
 ### 2. Revenue & Share by Product Category (Q2)
 | Category | Revenue | Share (%) |
@@ -47,6 +48,7 @@
 | 2026-10-01 | 4,450,985.00 | 4,715,580.00 | -5.61 |
 
 - **Recommendation:** Run retention and reactivation promos in August–October to offset the post-July pullback.
+![Q4 MoM Growth](q4_mom_growth.png)
 
 ### 5. Repeat-Customer Rate (Q5)
 - **Result:** **201 repeat customers** out of **205 ordering customers** (**98.05%** repeat-customer rate).
@@ -100,3 +102,4 @@
 
 - **Recommendation:** Send targeted second-order incentives to the 4 one-time buyers and onboarding nudges to the 2 inactive accounts.
 ```[cite: 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+![Q10 Customer Segments](q10_customer_segments.png)
