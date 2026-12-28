@@ -70,7 +70,17 @@ In Week 2, `orders` was normalized by extracting product line items into a new `
 - Before indexing: ![EXPLAIN Before](explain_before.png)
 - After indexing: ![EXPLAIN After](explain_after.png)
 
+## Rebuild & Run (Fresh Clone)
 
+1. Create a PostgreSQL database (for example, shoplens) and open it in pgAdmin 4 (Query Tool) or psql.
+2. Run the SQL scripts in order:
+   - schema.sql (or your initial table creation script)
+   - seed.sql (or your initial seed data script)
+   - import_week3.sql (staging import, deduplication, sequence sync)
+   - views.sql (monthly_revenue and customer_summary)
+   - indexes.sql (B-tree indexes)
+   - report.sql (Week 4 analytics queries Q1–Q10)
+3. Review the final summary and schema diagram in [REPORT.md](REPORT.md) (er_diagram.png).
 
 
 
