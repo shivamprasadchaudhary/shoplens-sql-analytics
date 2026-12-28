@@ -101,5 +101,4 @@
 | No Orders | 2 | 0.00 |
 
 - **Recommendation:** Send targeted second-order incentives to the 4 one-time buyers and onboarding nudges to the 2 inactive accounts.
-```[cite: 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
 ![Q10 Customer Segments](q10_customer_segments.png)
